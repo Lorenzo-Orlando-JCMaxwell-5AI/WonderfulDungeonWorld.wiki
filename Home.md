@@ -5,7 +5,7 @@
 Minigioco RPG 2D(Role Play Game, in italiano: gioco di ruolo) sviluppato per essere presentato come area progetto all'esame di stato. Il gioco ha come obbiettivo l'apprendimento del linguaggio di programmazione e dei software utilizzati per realizzarlo.
 
 
-### Software
+### Linguaggio di programmazione e software
 * Gioco sviluppato in linguaggio C# 
 * Utilizzato Unity 5.4.1f 
 * Creazione delle mappe con Tiled Map Editor
