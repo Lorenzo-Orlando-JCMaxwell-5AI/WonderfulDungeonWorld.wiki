@@ -11,7 +11,7 @@ Minigioco RPG 2D(Role Play Game, in italiano: gioco di ruolo) sviluppato per l' 
 * Trama del gioco tratta dalla campagna di D&D a cura degli autori del gioco
 
 ### Autori 
-Lolz & Casetta
+LolZ & Casetta
 
 
 
