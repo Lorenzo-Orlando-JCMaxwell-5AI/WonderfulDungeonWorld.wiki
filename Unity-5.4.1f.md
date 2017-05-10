@@ -1,0 +1,1 @@
+Unity è un ambiente di sviluppo gratuito che permette la creazione di videogiochi 2D o 3D. Il software gira sia su Windows sia su MACOS, i giochi che vengono sviluppati possono essere giocati su 
