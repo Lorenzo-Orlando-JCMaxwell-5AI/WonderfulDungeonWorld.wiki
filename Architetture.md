@@ -12,7 +12,9 @@ Il gioco presenta una ambientazione a tema fantasy classico dei forgotten realms
 * le razze dei personaggi che potranno presentarsi saranno umani o elfi alti;
 * le principali classi sono il guerriero(guardie, avventuriero, ladri, mercenari o banditi) e classi magiche(sacerdoti, maghi e stregoni);
 
-Le ambientazioni presentati saranno: il paesino di inizio gioco dove inizieremo la nostra avventura, il castello del regno e la taverna.
+Troveremo molti cittadini del regno governato da un re(ogni riferimento a persone è puramente casuale), il capitano della guardia cittadina e il suo vice, le varie guardie, i mercanti, l'oste e gli NPC.
+
+Le ambientazioni presentati saranno: il paesino di inizio gioco dove inizieremo la nostra avventura, il castello del regno, il bosco e la taverna.
 
 
 Gli script scritti sono:
