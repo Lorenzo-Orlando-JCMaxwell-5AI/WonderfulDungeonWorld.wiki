@@ -13,9 +13,11 @@ Minigioco RPG 2D(Role Play Game, in italiano: gioco di ruolo) sviluppato per ess
 * Creazione di personaggi mediante l'utilizzo di GameCharacterHub 5.4.2
 
 
-### Patch Notes 0.1
+### Patch Notes 0.2
 * Aggiunte nuove mappe
 * Trama del gioco tratta dalla campagna di D&D a cura degli autori del gioco
+* Creati nuovi NPC
+* Musiche in corso di svolgimento
 
 
 ### Autori 
