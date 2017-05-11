@@ -7,11 +7,11 @@ Il programma è stato sviluppato in C# e con i seguenti programmi:
 * [FLStudio10](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/FLStudio10) : è stato uilizzato per la creazione delle musiche per il gioco;
 
 # Architettura bassa
-Il gioco presenta una ambientazione a tema fantasy classico dei forgotten realms(ambientazione classica principalmente introdotta nel GDR Dungeons and Dragons o DnD), quindi non si troverà nulla riferito ai giorni nostri, questo rispecchierà rispettivamente:
-* il nostro avventuriero come guerriero;
-* le razze dei personaggi che potranno presentarsi saranno umani o elfi alti;
-* le principali classi sono il guerriero(guardie, avventuriero, ladri, mercenari o banditi) e classi magiche(sacerdoti, maghi e stregoni);
-
-Troveremo molti cittadini del regno governato da un re(ogni riferimento a persone è puramente casuale), il capitano della guardia cittadina e il suo vice, le varie guardie, i mercanti, l'oste e gli NPC.
-
-Le ambientazioni presentati saranno: il paesino di inizio gioco dove inizieremo la nostra avventura, il castello del regno, il bosco e la taverna.
+Le animazioni del personaggio sono state create mediante il tool di animazione di Unity e le singole immagini
+dei personaggi che si muovono. Per far si che la telecamera del gioco segua il personaggio abbiamo creato uno 
+script apposito come anche quello per la vita e per caricare una nuova scena, per passare da una mappa ad un 
+altra. Il personaggio sconfiggerà i nemici utilizzando la spada che avrà un animazione solo nei luoghi dove ci 
+saranno nemici e non in luoghi pacifici come città o dentro case, quando la vita del giocatore finisce il livello 
+verrà ricaricato, mentre i nemici se vengono sconfitti verranno distrutti come oggetto. Le collisioni nelle mappe sono fatte mediante l'uso di Tiled Map Editor e perfezionate su Unity con una semplice funzionalità.
+Alcuni oggetti come la telecamera il personaggio e i nemici sono salvati nella cartella prefab per non ricrearli 
+ogni volta che il personaggio cambia area.
