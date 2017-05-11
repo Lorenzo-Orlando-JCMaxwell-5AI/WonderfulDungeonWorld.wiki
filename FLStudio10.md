@@ -1,0 +1,2 @@
+FLStudio10 è un software per realizzare svariati tipi di musiche dato che è dotato di una libreria vasta di frammenti di varie composizioni, oppure vi è possibile aggiungere altri file audio alla libreria iniziale per espanderla.
+Il software richiede una licenza a pagamento.
