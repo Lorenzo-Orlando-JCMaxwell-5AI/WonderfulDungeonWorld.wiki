@@ -7,6 +7,12 @@ Il programma è stato sviluppato in C# e con i seguenti programmi:
 * [FLStudio10](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/FLStudio10) : è stato uilizzato per la creazione delle musiche per il gioco;
 
 # Architettura bassa
+Il gioco presenta una ambientazione a tema fantasy classico dei forgotten realms(ambientazione classica principalmente introdotta nel GDR Dungeons and Dragons o DnD), quindi non si troverà nulla riferito ai giorni nostri, questo rispecchierà rispettivamente:
+* il nostro avventuriero come guerriero;
+* le razze dei personaggi che potranno presentarsi saranno umani o elfi alti;
+* le principali classi sono il guerriero(guardie, avventuriero, ladri, mercenari o banditi) e classi magiche(sacerdoti, maghi e stregoni);
+
+Le ambientazioni presentati saranno: il paesino di inizio gioco dove inizieremo la nostra avventura, il castello del regno e la taverna.
 
 
 Gli script scritti sono:
