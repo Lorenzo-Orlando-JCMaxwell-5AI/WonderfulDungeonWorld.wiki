@@ -1,10 +1,11 @@
 # Architettura alta
 Il programma è stato sviluppato in C# e con i seguenti programmi:
-* [Unity 5.4.1f](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Unity-5.4.1f) : è stato utilizzato come motore grafico, gestione delle varie scene e script C#;
-* [Tiled Map Editor](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Tiled-Map-Editor) : è stato utilizzato per la creazione delle mappe di gioco e per le collisioni con gli oggetti;
-* [Tile2Unity]() : è stato utilizzato per l'importazione delle mappe da Tiled a Unity;
-* [GameCharacterHub v2.5.4](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Game-Character-Hub) : è stato utilizzato per la creazione dei personaggi(PG e NPC);
-* [FLStudio10](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/FLStudio10) : è stato uilizzato per la creazione delle musiche per il gioco;
+* [Unity 5.4.1f](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Unity-5.4.1f) : utilizzato come motore grafico, per la gestione delle varie scene, per la creazione delle animazioni dei personaggi e dei nemici, creazione script C#;
+* [Tiled Map Editor](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Tiled-Map-Editor) : utilizzato per la creazione delle mappe di gioco e per le collisioni con gli oggetti, successivamente aggiustate su Unity;
+* [Tile2Unity]() : utilizzato per l'importazione delle mappe da Tiled a Unity;
+* [GameCharacterHub v2.5.4](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Game-Character-Hub) : utilizzato per la creazione dei personaggi(PG e NPC);
+* [FLStudio10](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/FLStudio10) : utilizzato per la creazione delle musiche per il gioco.
+I file usati nello sviluppo del gioco sono script C# per la gestione della maggior parte delle cose, sprite di personaggi che ci narreranno la storia e le mappe che andranno a comporre le scene su Unity.
 
 # Architettura bassa
 Le animazioni del personaggio sono state create mediante il tool di animazione di Unity e le singole immagini
