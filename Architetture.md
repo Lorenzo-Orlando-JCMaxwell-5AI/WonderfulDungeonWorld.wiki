@@ -8,7 +8,7 @@ Il programma è stato sviluppato in C# e con i seguenti programmi:
 
 I file usati nello sviluppo del gioco sono script C# (10 per il momento) per la gestione della maggior parte delle cose, sprite di personaggi che ci narreranno la storia e le mappe che andranno a comporre le scene su Unity.
 
-# Architettura bassa
+# Architettura dettagliata
 Le animazioni del personaggio sono state create mediante il tool di animazione di Unity e le singole immagini
 dei personaggi che si muovono. Per far si che la telecamera del gioco segua il personaggio abbiamo creato uno 
 script apposito come anche quello per la vita e per caricare una nuova scena, per passare da una mappa ad un 
