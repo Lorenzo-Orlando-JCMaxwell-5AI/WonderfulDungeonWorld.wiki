@@ -6,7 +6,7 @@ Il programma è stato sviluppato in C# e con i seguenti programmi:
 * [GameCharacterHub v2.5.4](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/Game-Character-Hub) : utilizzato per la creazione dei personaggi(PG e NPC);
 * [FLStudio10](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/FLStudio10) : utilizzato per la creazione delle musiche per il gioco.
 
-I file usati nello sviluppo del gioco sono script C# (10 per il momento) per la gestione della maggior parte delle cose, sprite di personaggi che ci narreranno la storia e le mappe che andranno a comporre le scene su Unity.
+I file usati nello sviluppo del gioco sono: script C# (10 per il momento) per la gestione della maggior parte delle cose, sprite di personaggi che ci narreranno la storia e le mappe che andranno a comporre le scene su Unity.
 
 # Architettura dettagliata
 Le animazioni del personaggio sono state create mediante il tool di animazione di Unity e le singole immagini
