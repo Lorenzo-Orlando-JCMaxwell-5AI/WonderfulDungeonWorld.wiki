@@ -7,6 +7,8 @@ Il programma è stato sviluppato in C# e con i seguenti programmi:
 * [FLStudio10](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/wiki/FLStudio10) : utilizzato per la creazione delle musiche per il gioco.
 
 I file usati nello sviluppo del gioco sono: script C# (10 per il momento) per la gestione della maggior parte delle cose, sprite di personaggi che ci narreranno la storia e le mappe che andranno a comporre le scene su Unity.
+I personaggi presenti nel gioco saranno 11(compreso il personaggio del giocatore), dei quali si suddivideranno in 7 maschi e 3 femmine,i personaggi maschi verranno suddivisi in ruoli: guardie, popolani, capitano delle guardie, vice capitano della guardia cittadina, il re, il nostro avventuriero e l'oste della taverna;
+Mentre i personaggi femmina si suddivideranno in : popolane, chieriche e maghe.
 
 # Architettura dettagliata
 Le animazioni del personaggio saranno create mediante il tool di animazione di Unity e le singole immagini
