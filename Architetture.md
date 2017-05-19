@@ -15,5 +15,5 @@ script apposito come anche quello per la vita e per caricare una nuova scena, pe
 altra. Il personaggio sconfiggerà i nemici utilizzando la spada che avrà un animazione solo nei luoghi dove ci 
 saranno nemici e non in luoghi pacifici come città o dentro case, quando la vita del giocatore finisce il livello 
 verrà ricaricato, mentre i nemici se vengono sconfitti verranno distrutti come oggetto. Le collisioni nelle mappe sono fatte mediante l'uso di Tiled Map Editor e perfezionate su Unity con una semplice funzionalità.
-Alcuni oggetti come la telecamera il personaggio e i nemici sono salvati nella cartella prefab per non ricrearli 
+Alcuni oggetti come la telecamera, il personaggio e i nemici sono salvati nella cartella prefab per non ricrearli 
 ogni volta che il personaggio cambia area.
