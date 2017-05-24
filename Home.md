@@ -5,7 +5,7 @@ L'obbiettivo di questo software è l'apprendimento del linguaggio di programmazi
 usati per la realizzazione del gioco.
 Il gioco realizzato è una demo di un videogioco RPG 2D(Role Play Game, in italiano: gioco di ruolo) sviluppato per essere presentato come area progetto all'esame di stato.
 
-### Che cosa gioco?
+### A che cosa gioco?
 Il gioco consiste nel comandare le azioni del protagonista per sconfiggere i nemici, esplorare il mondo
 di gioco e scoprire la storia andando avanti nel gioco parlando con i vari personaggi che si incontreranno durante
 il viaggio.
