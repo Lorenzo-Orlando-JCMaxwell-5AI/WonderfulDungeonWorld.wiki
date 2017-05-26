@@ -12,7 +12,9 @@ Mentre i personaggi femmina si suddivideranno in : popolane, chieriche e maghe. 
 
 # Architettura dettagliata
 Le animazioni del personaggio saranno create mediante il tool di animazione di Unity e le singole immagini
-dei personaggi che si muovono. Gli script utilizzati per lo sviluppo del gioco sono:
+dei personaggi che si muovono. 
+
+Gli script utilizzati per lo sviluppo del gioco sono:
 * [CameraController](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/CameraController.cs) che controlla la telecamera, che seguirà il personaggio;
 * [EnemyHealthManager](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/EnemyHealthManager.cs) è uno script per i nemici che tiene conto della vita dei nemici e la scala con gli attacchi del personaggio;
 * [LoadNewArea](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/LoadNewArea.cs) che permette di caricare una nuova area passando sopra una determinata zona;
