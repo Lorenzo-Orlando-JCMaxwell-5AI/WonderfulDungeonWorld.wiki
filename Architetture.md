@@ -8,13 +8,18 @@ Il programma è stato sviluppato in C# e con i seguenti programmi:
 
 I file usati nello sviluppo del gioco sono: script C# (10 per il momento) per la gestione della maggior parte delle cose, sprite di personaggi che ci narreranno la storia e le mappe che andranno a comporre le scene su Unity.
 I personaggi presenti nel gioco saranno 11(compreso il personaggio del giocatore), dei quali si suddivideranno in 7 maschi e 3 femmine,i personaggi maschi verranno suddivisi in ruoli: guardie, popolani, capitano delle guardie, vice capitano della guardia cittadina, il re, il nostro avventuriero e l'oste della taverna;
-Mentre i personaggi femmina si suddivideranno in : popolane, chieriche e maghe.
+Mentre i personaggi femmina si suddivideranno in : popolane, chieriche e maghe. Le mappe per il momento sono 8 tra le principali la città dove il protagonista inizia, la sua casa e una strada che conduce al regno. I suoni per ora sono 2 che verranno utilizzati nei vari ambienti per esempio la città.
 
 # Architettura dettagliata
 Le animazioni del personaggio saranno create mediante il tool di animazione di Unity e le singole immagini
-dei personaggi che si muovono. Per far si che la telecamera del gioco segua il personaggio creeremo uno 
-script apposito come anche quello per la vita e per caricare una nuova scena, per passare da una mappa ad un 
-altra. Il personaggio sconfiggerà i nemici utilizzando la spada che avrà un animazione solo nei luoghi dove ci 
+dei personaggi che si muovono. Gli script utilizzati per lo sviluppo del gioco sono:
+* CameraController che controlla la telecamera, che seguirà il personaggio;
+* EnemyHealthManager è uno script per i nemici che tiene conto della vita dei nemici e la scala con gli attacchi del personaggio;
+* LoadNewArea che permette di caricare una nuova area passando sopra una determinata zona;
+* SlimeController che gestisce il movimento random degli slime;
+* PlayerController gestisce il movimento del giocatore e la sua animazione di attacco.
+
+Il personaggio sconfiggerà i nemici utilizzando la spada che avrà un animazione solo nei luoghi dove ci 
 saranno nemici e non in luoghi pacifici come città o dentro case, quando la vita del giocatore finisce il livello 
 verrà ricaricato, mentre i nemici se vengono sconfitti verranno distrutti come oggetto. Le collisioni nelle mappe verranno realizzate mediante l'uso di Tiled Map Editor e perfezionate su Unity con una semplice funzionalità.
 Alcuni oggetti come la telecamera, il personaggio e i nemici verranno salvati nella cartella prefab per non ricrearli 
