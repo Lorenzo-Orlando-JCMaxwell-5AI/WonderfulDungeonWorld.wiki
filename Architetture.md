@@ -13,11 +13,11 @@ Mentre i personaggi femmina si suddivideranno in : popolane, chieriche e maghe. 
 # Architettura dettagliata
 Le animazioni del personaggio saranno create mediante il tool di animazione di Unity e le singole immagini
 dei personaggi che si muovono. Gli script utilizzati per lo sviluppo del gioco sono:
-* CameraController che controlla la telecamera, che seguirà il personaggio;
-* EnemyHealthManager è uno script per i nemici che tiene conto della vita dei nemici e la scala con gli attacchi del personaggio;
-* LoadNewArea che permette di caricare una nuova area passando sopra una determinata zona;
-* SlimeController che gestisce il movimento random degli slime;
-* PlayerController gestisce il movimento del giocatore e la sua animazione di attacco.
+* [CameraController](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/CameraController.cs) che controlla la telecamera, che seguirà il personaggio;
+* [EnemyHealthManager](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/EnemyHealthManager.cs) è uno script per i nemici che tiene conto della vita dei nemici e la scala con gli attacchi del personaggio;
+* [LoadNewArea](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/LoadNewArea.cs) che permette di caricare una nuova area passando sopra una determinata zona;
+* [SlimeController](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/SlimeControler.cs) che gestisce il movimento random degli slime;
+* [PlayerController](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/Test/WonderfulDungeonWorld/Assets/Script/PlayerController.cs) gestisce il movimento del giocatore e la sua animazione di attacco.
 
 Il personaggio sconfiggerà i nemici utilizzando la spada che avrà un animazione solo nei luoghi dove ci 
 saranno nemici e non in luoghi pacifici come città o dentro case, quando la vita del giocatore finisce il livello 
