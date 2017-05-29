@@ -1,5 +1,6 @@
 # Specifiche interne
 
+Le specifiche interne sono:
 * Utilizzo del linguaggio C#;
 * Utilizzo di Unity 5.4.1f1;
 * Utilizzo di GameCharacterHub 5.4.2;
