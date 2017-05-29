@@ -1,2 +1,2 @@
 Tled Map Editor è un software che permette di creare mappe per giochi 2d, tramite l'utilizzo di Tiles facilmente reperibili su siti e forum in internet.Il software è gratuito ma i tiles dovranno essere cercati e scaricati dall'utente, non richiede grandi competenze di grafica o design perchè molto user-friendly. 
-Sito ufficiale di [Tiled Map Editor](http://www.mapeditor.org/)
+Il software è scaricabile gratuitamente al seguente link--> [Tiled Map Editor](http://www.mapeditor.org/)
