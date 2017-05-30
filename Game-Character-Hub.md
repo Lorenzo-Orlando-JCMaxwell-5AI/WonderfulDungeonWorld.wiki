@@ -4,3 +4,7 @@ Il software è scaricabile gratuitamente al seguente link--> [Game Character Hub
 
 Ecco qua una breve spiegazione di GameCharacterHub
 ![](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/master/Immagini/GCH.PNG)
+
+si inizia partendo dal creare un nuovo personaggio cliccando su file --> new --> Character[RPG maker VX Ace] (modello consigliato).
+A questo punto bisogna aprire gli oggetti che vogliamo montare andando su Character --> Add item or drawing layer -->
+add item, a questo punto vedrete la finestra a destra come in figura sopra dalla quale potete usare i diversi oggetti disponibili.
