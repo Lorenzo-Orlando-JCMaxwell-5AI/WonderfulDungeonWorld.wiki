@@ -2,7 +2,7 @@ Game Character Hub è un software molto semplice da utilizzare che permette di c
 La libreria è dotata già di sprites di personaggi con rispettiva animazione(con velocità modificabile) di movimento, vestiario vario per molteplici ambientazioni(fantasy, moderno, steampunk, etc....). 
 Il software è scaricabile gratuitamente al seguente link--> [Game Character Hub](http://store.steampowered.com/app/292230/Game_Character_Hub/?l=italian)
 
-Ecco qua una breve spiegazione di GameCharacterHub
+# Spiegazione di GameCharacterHub
 ![](https://github.com/Lorenzo-Orlando-JCMaxwell-5AI/WonderfulDungeonWorld/blob/master/Immagini/GCH.PNG)
 
 si inizia partendo dal creare un nuovo personaggio cliccando su file --> new --> Character[RPG maker VX Ace] (modello consigliato).
